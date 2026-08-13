@@ -1,0 +1,189 @@
+{
+  "total_reviews": 4000,
+  "overall_sentiment": {
+    "positive": 2063,
+    "negative": 1937,
+    "positive_ratio": 0.516,
+    "negative_ratio": 0.484
+  },
+  "sentiment_by_category": {
+    "Unknown": {
+      "negative": 0.484,
+      "positive": 0.516
+    }
+  },
+  "top_negative_keywords": [
+    [
+      "book",
+      1225
+    ],
+    [
+      "one",
+      743
+    ],
+    [
+      "movie",
+      723
+    ],
+    [
+      "all",
+      639
+    ],
+    [
+      "like",
+      620
+    ],
+    [
+      "from",
+      539
+    ],
+    [
+      "out",
+      507
+    ],
+    [
+      "about",
+      493
+    ],
+    [
+      "what",
+      488
+    ],
+    [
+      "good",
+      477
+    ],
+    [
+      "don't",
+      439
+    ],
+    [
+      "there",
+      437
+    ],
+    [
+      "read",
+      430
+    ],
+    [
+      "only",
+      425
+    ],
+    [
+      "time",
+      420
+    ],
+    [
+      "get",
+      415
+    ],
+    [
+      "when",
+      397
+    ],
+    [
+      "even",
+      372
+    ],
+    [
+      "it's",
+      358
+    ],
+    [
+      "more",
+      353
+    ]
+  ],
+  "top_positive_keywords": [
+    [
+      "book",
+      1245
+    ],
+    [
+      "great",
+      920
+    ],
+    [
+      "one",
+      782
+    ],
+    [
+      "all",
+      729
+    ],
+    [
+      "good",
+      724
+    ],
+    [
+      "read",
+      585
+    ],
+    [
+      "movie",
+      584
+    ],
+    [
+      "like",
+      582
+    ],
+    [
+      "from",
+      496
+    ],
+    [
+      "love",
+      466
+    ],
+    [
+      "it's",
+      456
+    ],
+    [
+      "about",
+      441
+    ],
+    [
+      "more",
+      421
+    ],
+    [
+      "out",
+      420
+    ],
+    [
+      "when",
+      413
+    ],
+    [
+      "who",
+      394
+    ],
+    [
+      "best",
+      382
+    ],
+    [
+      "what",
+      379
+    ],
+    [
+      "some",
+      378
+    ],
+    [
+      "well",
+      376
+    ]
+  ],
+  "alerts": [
+    "ALERT: Negative review ratio (48.4%) exceeds threshold (35%).",
+    "ALERT: Category 'Unknown' has 48.4% negative reviews."
+  ],
+  "recommendations": [
+    "Overall negative sentiment is high (48.4%) - prioritize a root-cause review of recent products/listings.",
+    "'Unknown' has the highest negative rate (48.4%) - consider a quality audit for this category.",
+    "Most frequent complaint keywords: book, one, movie, all, like. Strong candidates for QA / support-team focus.",
+    "Customers most often praise: book, great, one, all, good. Consider highlighting these in marketing copy."
+  ]
+}

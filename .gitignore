@@ -1,0 +1,15 @@
+
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+model/checkpoints/
+model/distilbert-sentiment/model.safetensors
+*.h5
+*.pkl
+*.pt
+*.bin
+*.csvs
+.env
